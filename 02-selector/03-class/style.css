@@ -1,0 +1,15 @@
+/* class selector
+.class-name{
+    property: value;
+} */
+.title{
+    color: red;
+    background-color: pink;
+}
+.text{
+    color: green;
+    background-color: aquamarine;
+}
+.black{
+    color: black;
+}

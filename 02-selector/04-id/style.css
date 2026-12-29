@@ -1,0 +1,13 @@
+/* id selector
+# hash
+#id-name{
+    property: value;
+} */
+#title{
+   color: blue; 
+   background-color: dodgerblue;
+}
+#text{
+    color: red;
+    background-color: pink;
+}

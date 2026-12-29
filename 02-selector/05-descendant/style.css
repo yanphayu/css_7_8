@@ -1,0 +1,11 @@
+/* descendant selector
+tagA tagb
+parent child/grandChild{
+    property: value;
+} */
+.box p{
+    background-color: red;
+}
+.box div p{
+    background-color: blue;
+}

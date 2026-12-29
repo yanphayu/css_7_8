@@ -1,0 +1,28 @@
+.box1{
+    width: 150px;
+    height: 150px;
+    background: dodgerblue;
+    margin: 5rem auto;
+
+    /* transform: translateX(100px); */
+    /* transform: translateY(100px); */
+    transition: all 0.5s linear;
+}
+.box1:hover{
+    transform: translate(100px,100px);
+}
+.box2{
+    width: 150px;
+    height: 150px;
+    background: red;
+    margin: 5rem auto;
+}
+.box2 .wof{
+    width: 25%;
+    height: 25%;
+    background: gold;
+    transition: all 0.3s ease-in-out;
+}
+.box2:hover .wof{
+    transform: translate(-100px,0px);
+}

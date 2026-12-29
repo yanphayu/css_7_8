@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color gradient</title>
+    <style>
+        .box{
+            width: 400px;
+            height: 250px;
+            border: 1px solid black;
+            margin: 1rem auto;
+        }
+        .box1{
+            /* background-image: linear-gradient(red,blue); */
+            /* background-image: linear-gradient(to right,red,blue); */
+            /* background-image: linear-gradient(125deg,red,blue); */
+
+            /* background-image: linear-gradient(125deg,color start% stop%); */
+            background-image: linear-gradient(90deg,red 0% 20%,blue 30% 100%);
+        }
+        .box2{
+            /* background-image: radial-gradient(red,blue); */
+            /* background-image: radial-gradient(circle,red,blue); */
+            background-image: radial-gradient(circle,red 0% 25%,white 25% 100%);
+        }
+        .box3{
+            background-image: conic-gradient(red,blue,red);
+        }
+    </style>
+</head>
+<body>
+    <!-- .box.box$*3 -->
+    <div class="box box1"></div>
+    <div class="box box2"></div>
+    <div class="box box3"></div>
+</body>
+</html>

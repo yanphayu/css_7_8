@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Pseudo element</title>
+        <style>
+            p::first-letter {
+                font-size: 2rem;
+            }
+            p::first-line {
+                color: blue;
+            }
+            h3::before{
+                content: "❤️";
+            }
+            h3::after{
+                content: "🔥";
+            }
+            h3:hover:after{
+                content: "💧";
+            }
+            /* p::selection{
+                background: rgba(128, 128, 128, 0.434);
+            }
+            h3::selection{
+                background: rgba(128, 128, 128, 0.434);
+            } */
+            ::selection{
+                background: rgba(128, 128, 128, 0.434);
+            }
+            input::placeholder{
+                color: rgba(255, 0, 0, 0.4);
+            }
+            body::-webkit-scrollbar{
+                display: none;
+            }
+            select{
+                width: 100px;
+                appearance: base-select;
+                border-radius: 5px;
+            }
+            select:open::picker-icon{
+                rotate: 180deg;
+            }
+            select::picker(select){
+                width: 100px;
+                margin-block: 5px;
+                appearance: base-select;
+                border-radius: 5px;
+            }
+            option::checkmark{
+                display: none;
+            }
+        </style>
+    </head>
+    <body>
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quisquam,
+            qui? Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt
+            culpa explicabo exp
+        </p>
+        <h3 title="hahaha">Welcome</h3>
+        <input type="text" placeholder="text...">
+        <select>
+            <option>Cambodia</option>
+            <option>Chinese</option>
+            <option>French</option>
+        </select>
+    </body>
+</html>

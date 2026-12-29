@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Absolute</title>
+    <style>
+        .box1{
+            width: 250px;
+            height: 250px;
+            background-color: red;
+
+            position: absolute;
+            z-index: 1;
+        }
+        .box2{
+            width: 250px;
+            height: 250px;
+            background-color: blue;
+
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            z-index: 0;
+        }
+        .container{
+            width: 400px;
+            height: 400px;
+            background-color: gray;
+
+            border-radius: 50%;
+
+            margin: 3rem auto;
+            position: relative;
+        }
+        .box3{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+
+            border-radius: 50%;
+            border: 3px solid white;
+
+            position: absolute;
+            /* top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%); */
+            bottom: 0;
+            right: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- <div class="box1"></div>
+    <div class="box2"></div> -->
+
+    <div class="container">
+        <div class="box3"></div>
+    </div>
+    <!-- .container>.box3 -->
+</html>

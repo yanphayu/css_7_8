@@ -1,0 +1,25 @@
+/* tag1,tag2,...,tagN{
+    property: value;
+} */
+h1,p{
+    color: goldenrod;
+}
+/* .class1,.class2,.classN{
+    property: value;
+} */
+.text,.heading{
+    color: red;
+}
+/* 
+#id1,#id2,...,#idN{
+    property: value;
+} */
+#sub-heading,#sub-text{
+    color: blue;
+}
+/* (tag or .class or #id),(tag or .class or #id),...{
+    property: value;
+} */
+h3,#sup-ko,.sup-text{
+    background-color: red;
+}

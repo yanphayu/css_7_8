@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Box shadow</title>
+        <style>
+            .box {
+                width: 400px;
+                height: 400px;
+                background-color: purple;
+
+                margin: 3rem auto;
+
+                /* border-radius: 50%; */
+
+                /* box-shadow: x y blur size color; */
+                /* box-shadow: 0 0 0 10px rgba(128, 0, 128, 0.8); */
+                /* box-shadow: 0 0 10px 0 rgba(128, 0, 128, 0.8); */
+                box-shadow: 
+                        10px 10px 0 0 rgba(128, 0, 128, 0.8)
+                       ,20px 20px 0 0 rgba(128, 0, 128, 0.6)
+                       ,30px 30px 0 0 rgba(128, 0, 128, 0.4);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box"></div>
+    </body>
+</html>

@@ -1,0 +1,9 @@
+/*
+Universal selector
+*{
+    property: value;
+} */
+*{
+    color: greenyellow;
+    background-color: black;
+}

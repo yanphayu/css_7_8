@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    height: 80px;
+    padding: 0.5rem 1rem;
+    background-color: whitesmoke;
+    position: relative;
+}
+.navbar-container{
+    position: sticky;
+    top: 0;
+    z-index: 999999;
+}
+.navbar .navbar-logo{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 1px solid black;
+    background-image: url(https://i.pinimg.com/1200x/87/48/13/87481377c6eff0fb55ad838932e6e0bc.jpg);
+    background-size: 100% 100%;
+    position: absolute;
+    top: 0.6rem;
+    left: 10%;
+}
+.navbar .navbar-menu{
+    position: absolute;
+    left: 38%;
+    top: 1.6rem;
+}
+.navbar .navbar-menu a{
+    font-size: 2rem;
+    margin-inline: 1rem;
+    text-decoration: none;
+    color: black;
+}
+.navbar .navbar-action{
+    font-size: 2rem;
+    position: absolute;
+    top: 1.4rem;
+    right: 10%;
+    cursor: pointer;
+    color: black;
+}
+.hero{
+    background: url(image.png);
+    background-position: center;
+    height: 90vh;
+    color: white;
+    text-align: center;
+    padding-top: 9rem;
+    padding-inline: 4rem;
+    font-size: 2rem;
+}
+section{
+    padding: 2rem;
+    height: 90vh;
+}
+section h1{
+    text-align: center;
+}
+#home,#service{
+    background-color: whitesmoke;
+}
+#home .container{
+    height: 100%;
+    background-color: red;
+    position: relative;
+}
+#home .container .box{
+    width: 300px;
+    height: 500px;
+    background: gold;
+    position: absolute;
+}
+#home .container .box1{
+    top: 10%;
+    left: 10%;
+    background-image: url(image1.png);
+    background-size: cover;
+}
+#home .container .box2{
+    top: 10%;
+    left: 40%;
+}
+#home .container .box3{
+    top: 10%;
+    left: 70%;
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Font</title>
+        <style>
+            @font-face {
+                font-family: "myFont";
+                src: url("Game\ Of\ Squids.ttf");
+            }
+            .text1 {
+                font-weight: 900;
+            }
+            .text2 {
+                font-style: italic;
+            }
+            .text3 {
+                /* center,start,end,justify */
+                text-align: center;
+            }
+            .text4 {
+                /* text-decoration: line-through; */
+                /* text-decoration: underline; */
+                text-decoration: overline;
+                /* text-decoration: overline dashed; */
+                /* text-decoration: overline dotted; */
+                /* text-decoration: overline double; */
+                /* text-decoration: overline solid; */
+            }
+            .text5 {
+                /* text-shadow: x y size color; */
+                /* text-shadow: 0.5px 0.5px 0px red,
+                         1px 1px 0px darkred,
+                         1.5px 1.5px 0px red; */
+                font-family: "myFont";
+                background-color: black;
+                color: aqua;
+                text-shadow:
+                    0px 0px 1px aqua,
+                    0.5px 0.5px 1px aqua;
+            }
+            .text6 {
+                /* text-transform: lowercase; */
+                /* text-transform: uppercase; */
+                text-transform: capitalize;
+            }
+            .text7 {
+                letter-spacing: 10px;
+            }
+            .text8 {
+                line-height: 25px;
+            }
+            .text9{
+                font-style: italic;
+                font-weight: 500;
+                text-decoration: line-through dotted;
+                letter-spacing: 10px;
+                text-shadow: 0px 0px 1px black;
+                text-align: center;
+                text-transform: uppercase;
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- p.text${Hello}*8 -->
+        <p class="text1">font-weight: 900;</p>
+        <p class="text2">font-style: italic;</p>
+        <p class="text3">text-align: center;</p>
+        <p class="text4">text-decoration: overline;</p>
+        <p class="text5">text-shadow: 0px 0px 1px aqua,0.5px 0.5px 1px aqua;</p>
+        <p class="text6">text-transform: capitalize;</p>
+        <p class="text7">letter-spacing: 10px;</p>
+        <p class="text8">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Error
+            fugiat magnam natus debitis eos odio perspiciatis accusantium et
+            illo dolorem! Sequi necessitatibus commodi, suscipit assumenda
+            nobis, possimus earum dolorum animi obcaecati totam molestias eius,
+            accusamus quae sunt. Culpa nesciunt nostrum sed sint deleniti, eius
+            aut accusantium quas blanditiis aliquid alias.
+        </p>
+        <div class="text9">Welcome to css</div>
+    </body>
+</html>

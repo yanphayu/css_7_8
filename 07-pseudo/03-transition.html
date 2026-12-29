@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transition</title>
+    <style>
+        .box{
+            width: 150px;
+            height: 150px;
+            background: conic-gradient(red,blue,red);
+            margin: 3rem auto;
+            border-radius: 50%;
+            transition: all 0.3s linear;
+        }
+        .box:hover{
+            rotate: 180deg;
+            border-radius: 0%;
+        }
+        ul{
+            background-color: red;
+            max-height: 0px;
+            overflow: hidden;
+            transition: all 0.3s linear;
+            padding: 0;
+            width: 200px;
+        }
+        a:hover + ul,ul:hover{
+            max-height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+    <a href="hi">menu</a>
+    <ul>
+        <li>apple</li>
+        <li>apple</li>
+        <li>apple</li>
+    </ul>
+</body>
+</html>

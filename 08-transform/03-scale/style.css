@@ -1,0 +1,28 @@
+.box1{
+    width: 200px;
+    height: 200px;
+    background: red;
+    margin: 5rem auto;
+    transition: all 0.3s ease-in-out;
+}
+.box1:hover{
+    transform: scale(1.3);
+}
+.box2{
+    width: 200px;
+    height: 200px;
+    background: blue;
+    margin: auto;
+    overflow: hidden;
+}
+.box2 .sub-box{
+    width: 100%;
+    height: 100%;
+    /* background: rgba(255, 217, 0, 0.304); */
+    background: url(https://i.pinimg.com/736x/ab/63/06/ab6306c7c9fccf507c9851eca1e66496.jpg);
+    background-size: 100% auto;
+    transition: all 0.3s ease-in-out;
+}
+.box2:hover .sub-box{
+    transform: scale(1.2);
+}

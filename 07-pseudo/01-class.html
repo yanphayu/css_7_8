@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Pseudo Class</title>
+        <style>
+            button {
+                border: none;
+                border-radius: 10px;
+                padding: 5px 15px;
+                background: linear-gradient(
+                    to right,
+                    rgba(255, 0, 0, 0.5),
+                    rgba(0, 0, 255, 0.5)
+                );
+            }
+            button:hover {
+                background: linear-gradient(to right, red, blue);
+            }
+            button:active {
+                background: linear-gradient(
+                    to right,
+                    rgba(255, 0, 0, 0.5),
+                    rgba(0, 0, 255, 0.5)
+                );
+            }
+            input[type="text"]{
+                appearance: none;
+                border: 1px solid gray;
+                border-radius: 10px;
+                padding: 5px 10px;
+            }
+            input[type="text"]:focus{
+                outline: none;
+                border: 1px solid black;
+            }
+            ul :first-child{
+                color: red;
+            }
+            ul :last-child{
+                color: blue;
+            }
+            ul :nth-child(2){
+                color: green;
+            }
+            input[type="checkbox"]:checked{
+                accent-color: red;
+            }
+            input[type="email"]:disabled{
+                background-color: rgba(255, 0, 0, 0.498);
+            }
+        </style>
+    </head>
+    <body>
+        <button>hover | active</button>
+        <input type="text">
+        <ul>
+            <li>apple</li>
+            <li>coconut</li>
+            <li>orange</li>
+            <li>banana</li>
+        </ul>
+        <input type="checkbox">
+        <input type="email" disabled>
+        <input type="email" >
+    </body>
+</html>

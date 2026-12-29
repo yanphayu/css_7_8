@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .navbar{
+            background-color: red;
+            text-align: center;
+        }
+        .dropdown-menu{
+            list-style: none;
+
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        .dropdown-link{
+            color: white;
+        }
+        .menu{
+            width: 100%;
+            position: absolute;
+            left: 0;
+            list-style: none;
+            background-color: gray;
+            visibility: hidden;
+
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+        .dropdown-link:hover + .menu{
+            visibility: visible;
+        }
+        .menu:hover{
+             visibility: visible;
+        }
+        .menu li ul li:hover{
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <ul class="dropdown-menu">
+            <li class="dropdown">
+                <a class="dropdown-link" href="#">Dropdown</a>
+                <ul class="menu">
+                    <li>
+                        <ul>
+                            <li>apple</li>
+                            <li>apple</li>
+                            <li>apple</li>
+                            <li>apple</li>
+                            <li>apple</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <ul>
+                            <li>apple</li>
+                            <li>apple</li>
+                            <li>apple</li>
+                            <li>apple</li>
+                            <li>apple</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <ul>
+                            <li>apple</li>
+                            <li>apple</li>
+                            <li>apple</li>
+                            <li>apple</li>
+                            <li>apple</li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a class="dropdown-link" href="#">Dropdown</a>
+                <ul class="menu">
+                    <li>Home1</li>
+                    <li>About1</li>
+                    <li>Service1</li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a class="dropdown-link" href="#">Dropdown</a>
+                <ul class="menu">
+                    <li>Home2</li>
+                    <li>About2</li>
+                    <li>Service2</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>

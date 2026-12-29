@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    background: gold;
+    margin: 5rem auto;
+    transition: all 10s linear;
+}
+
+.box:hover{
+    transform: rotate(3600deg);
+}

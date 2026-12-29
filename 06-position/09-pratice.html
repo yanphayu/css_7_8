@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>overflow</title>
+    <style>
+        .box{
+            width: 600px;
+            height: 300px;
+            background-color: gold;
+            margin: 3rem auto;
+            overflow-y: auto;
+        }
+        .box .sub-box{
+            padding: 0;
+            margin: 0;
+            min-width: 100%;
+            font-size: 3rem;
+            color: white;
+            text-align: center;
+        }
+        .box .sub-box li{
+            border-bottom: 1px solid white;
+        }
+        .box .sub-box .top{
+            position: sticky;
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <ul style="background: red;" class="sub-box">
+            <li style="background: red;" class="top">A</li>
+            <li style="background: red;">AKai</li>
+            <li style="background: red;">ALok</li>
+            <li style="background: red;">ADam</li>
+        </ul>
+        <ul style="background: blue;" class="sub-box">
+            <li style="background: blue;" class="top">B</li>
+            <li style="background: blue;">B001</li>
+            <li style="background: blue;">B002</li>
+            <li style="background: blue;">B003</li>
+        </ul>
+        <ul style="background: plum;" class="sub-box">
+            <li class="top">C</li>
+            <li>C001</li>
+            <li>C002</li>
+            <li>C003</li>
+        </ul>
+        <ul style="background: purple;" class="sub-box">
+            <li class="top">D</li>
+            <li>D001</li>
+            <li>D002</li>
+            <li>D003</li>
+        </ul>
+    </div>
+</body>
+</html>

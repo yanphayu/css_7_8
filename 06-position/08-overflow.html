@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>overflow</title>
+    <style>
+        .box{
+            display: flex;
+            width: 600px;
+            height: 600px;
+            background-color: gold;
+            margin: 3rem auto;
+            /* overflow: hidden; */
+            /* overflow: scroll; */
+            /* overflow: auto; */
+            /* overflow-y: scroll; */
+            overflow-x: auto;
+
+            /* visibility: visible; */
+            /* visibility: hidden; */
+            /* display: none; */
+        }
+        /* .box::-webkit-scrollbar{
+            display: none;
+        } */
+        .box .sub-box{
+            min-width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div style="background: red;" class="sub-box"></div>
+        <div style="background: blue;" class="sub-box"></div>
+        <div style="background: plum;" class="sub-box"></div>
+        <div style="background: purple;" class="sub-box"></div>
+        <div style="background: green;" class="sub-box"></div>
+    </div>
+</body>
+</html>
